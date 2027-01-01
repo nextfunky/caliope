@@ -30,6 +30,19 @@ Abra `http://localhost:8000`.
 
 Quem tem o código da sala pode entrar nela. Não publique o seu.
 
+### Controles
+| | Celular | Computador |
+| --- | --- | --- |
+| Andar | bola à esquerda | WASD ou setas |
+| Atacar | botão vermelho de cada lado | clique, mirando com o mouse |
+| Rolar | Rolar | Espaço |
+| Poder | botão do poder | Q ou botão direito |
+| Usar | botão claro | E |
+| Comer | Bolsa | 1 a 4 |
+| Bolsa | Bolsa | B |
+
+Ao mudar arquivos em `js/`, aumente o número `?v=` no fim do `index.html`, para ninguém jogar com uma versão antiga guardada no navegador.
+
 ## Como funciona
 
 | Arquivo | O que faz |
